@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://poetic-dieffenbachia-b477a8.netlify.app/sitemap.xml
